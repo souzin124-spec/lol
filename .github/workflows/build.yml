@@ -1,4 +1,3 @@
-
 name: Build Fabric Mod
 
 on:
@@ -31,4 +30,3 @@ jobs:
         with:
           name: mod-jar
           path: build/libs/*.jar
- 
